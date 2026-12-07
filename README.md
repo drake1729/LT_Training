@@ -76,3 +76,33 @@ Rerun the same command to resume. Windows: `run_all.ps1`, paths in a gitignored 
 `run_all.sh` runs this with fold 0 first and stops; the full 18 LoRA adapters need `FULL=1` (ask first).
 Every heavy script takes `--bs`, `--device`, `--max-gpu-mem` (hard per-process cap on the shared GPU) and
 resumes: finished folds are skipped. Rule files must have `status: approved`; `--allow-draft` is for smoke tests.
+
+## New Fork notes-
+- Context: I'm the owner of the GitHub repo blueoceansinfinite/LT_Training. A collaborator (GitHub user drake1729) cloned it, did work on a branch called `m4-full-cv`, and could not push to my repo (403, no write access). They forked the repo and pushed the branch to their fork instead:
+
+  Fork:   https://github.com/drake1729/LT_Training
+  Branch: m4-full-cv
+  PR:     they will open (or have opened) a pull request from drake1729:m4-full-cv into blueoceansinfinite/LT_Training
+
+Please read HANDOFF.md in the repo (if present) and the git log of that branch to understand what was done.
+
+My task: improve the dashboard design on top of their work.
+
+Please help me do the following, explaining each command before running it:
+
+1. In my local clone of LT_Training, add their fork as a remote and fetch their branch:
+     git remote add drake https://github.com/drake1729/LT_Training.git
+     git fetch drake m4-full-cv
+2. Check it out as a local branch and review what changed versus main:
+     git checkout -b m4-full-cv drake/m4-full-cv
+     git log --oneline main..m4-full-cv
+     git diff main...m4-full-cv --stat
+3. Make the dashboard design improvements on this branch and commit them.
+4. Then ask me which I want (don't pick for me):
+   a) Merge into main myself and push to my repo:
+        git checkout main && git merge m4-full-cv && git push origin main
+      (or merge their PR on GitHub first, then `git pull`, then add my design commits on top)
+   b) Push my design commits back to drake1729's branch so the PR updates. This only works if they added me as a collaborator on their fork, otherwise it will 403.
+        git push drake m4-full-cv
+
+Before any commit, run git status and warn me about large files (videos, .zip, .xlsx, model checkpoints) that should be in .gitignore. GitHub rejects files over 100 MB.
