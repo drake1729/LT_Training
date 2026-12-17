@@ -1,7 +1,7 @@
 # Learning-theory detection from classroom transcripts + video
 
 Three **independent binary** classifiers — behaviourism, cognitivism, constructivism — for 48 human-coded
-classroom episodes. Spec: `CLAUDE_CODE_BRIEF.md`. Working notes for Claude Code: `CLAUDE.md`.
+classroom episodes. Spec: `CODE_BRIEF.md`. Working notes for Code: `Code.md`.
 
 ## Framing (keep this)
 
