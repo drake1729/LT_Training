@@ -1,6 +1,6 @@
 # LT detection — project memory
 
-Full spec: **CLAUDE_CODE_BRIEF.md** (it wins over anything else, including this file).
+Full spec: **CODE_BRIEF.md** (it wins over anything else, including this file).
 On the GPU machine start with **HANDOFF.md** (setup, run order, STOP gates, resume/monitoring).
 
 ## Summary
