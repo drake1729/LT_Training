@@ -1,7 +1,7 @@
 # Handoff: running the LT pipeline on the GPU machine
 
-Audience: the Claude Code session on the Windows GPU machine (RTX 4090, 24 GB, shared with other jobs).
-Read this file first, then `CLAUDE.md` (non-negotiables) and `CLAUDE_CODE_BRIEF.md` (full spec; it wins on conflicts).
+Audience: the Code session on the Windows GPU machine (RTX 4090, 24 GB, shared with other jobs).
+Read this file first, then `Code.md` (non-negotiables) and `CODE_BRIEF.md` (full spec; it wins on conflicts).
 
 ## 1. What exists (written on a Mac without CUDA)
 
