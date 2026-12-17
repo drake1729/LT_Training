@@ -1,4 +1,4 @@
-# Brief for Claude Code: Learning-Theory (LT) detection from classroom transcripts + video
+# Brief for  Code: Learning-Theory (LT) detection from classroom transcripts + video
 
 Read this whole brief before writing any code. Build in the milestone order given near the end, stop after each milestone, and report what you found. Several assumptions about my data are marked **VERIFY**. Check them against the real files and ask me if they don't hold. Don't guess.
 
